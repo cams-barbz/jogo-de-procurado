@@ -48,7 +48,7 @@ As classes Police, Helicopter e Swat recebem essas notificações e verificam se
 
 O projeto também possui um diagrama de classes UML que representa a estrutura das classes e seus relacionamentos.
 
-Arquivo: `diagrama-uml.pdf`
+Arquivo: `diagrama_uml.pdf`
 
 ## Como executar
 
